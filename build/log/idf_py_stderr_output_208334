@@ -1,0 +1,14 @@
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyACM3 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40379382: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/enrik/esp/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0;33m--- Running /home/enrik/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/enrik/esp/esp-idf/tools/idf.py -p /dev/ttyACM3 app-flash...[0m
+[0;33m--- Running /home/enrik/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/enrik/esp/esp-idf/tools/idf.py -p /dev/ttyACM3 app-flash...[0m
+[0;33m--- Running /home/enrik/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/enrik/esp/esp-idf/tools/idf.py -p /dev/ttyACM3 app-flash...[0m
+ninja failed with exit code 1, output of the command is in the /home/enrik/Temp/ESP32S3GPS/build/log/idf_py_stderr_output_217230 and /home/enrik/Temp/ESP32S3GPS/build/log/idf_py_stdout_output_217230
+[1;31m--- Build failed[0m
+[1;31m--- Press Ctrl+] to exit monitor.
+--- Press Ctrl+F to build & flash project.
+--- Press Ctrl+A to build & flash app.
+--- Press any other key to resume monitor (resets target).
+[0m
+[0m

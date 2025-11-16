@@ -1,0 +1,66 @@
+[1/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/gnss.c.obj
+[2/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[3/8] Linking C static library esp-idf/main/libmain.a
+[4/8] Generating ld/sections.ld
+[5/8] Linking CXX executable heltec_gps_demo.elf
+[6/8] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /home/enrik/Temp/ESP32S3GPS/build/heltec_gps_demo.bin
+[7/8] cd /home/enrik/Temp/ESP32S3GPS/build/esp-idf/esptool_py && /home/enrik/.espressif/python_env/idf5.4_py3.12_env/bin/python /home/enrik/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/enrik/Temp/ESP32S3GPS/build/partition_table/partition-table.bin /home/enrik/Temp/ESP32S3GPS/build/heltec_gps_demo.bin
+heltec_gps_demo.bin binary size 0xbce20 bytes. Smallest app partition is 0x100000 bytes. 0x431e0 bytes (26%) free.
+[7/8] cd /home/enrik/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/enrik/esp/esp-idf -D "SERIAL_TOOL=/home/enrik/.espressif/python_env/idf5.4_py3.12_env/bin/python;;/home/enrik/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@app-flash_args" -D WORKING_DIRECTORY=/home/enrik/Temp/ESP32S3GPS/build -P /home/enrik/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM3 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x10000 heltec_gps_demo.bin
+esptool.py v4.10.0
+Serial port /dev/ttyACM3
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded Flash 8MB (GD)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 9c:13:9e:e8:4e:68
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x000ccfff...
+Compressed 773664 bytes to 481550...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001cade... (6 %)
+Writing at 0x00025fcc... (10 %)
+Writing at 0x000315b0... (13 %)
+Writing at 0x00037836... (16 %)
+Writing at 0x0003e308... (20 %)
+Writing at 0x000442a8... (23 %)
+Writing at 0x0004a28c... (26 %)
+Writing at 0x0004ff19... (30 %)
+Writing at 0x00055deb... (33 %)
+Writing at 0x0005b349... (36 %)
+Writing at 0x00060498... (40 %)
+Writing at 0x00065425... (43 %)
+Writing at 0x0006a2e9... (46 %)
+Writing at 0x0006f401... (50 %)
+Writing at 0x00074a8a... (53 %)
+Writing at 0x0007a81a... (56 %)
+Writing at 0x00080296... (60 %)
+Writing at 0x00085e0b... (63 %)
+Writing at 0x0008b97d... (66 %)
+Writing at 0x00091490... (70 %)
+Writing at 0x0009719a... (73 %)
+Writing at 0x0009c837... (76 %)
+Writing at 0x000a1cff... (80 %)
+Writing at 0x000ac642... (83 %)
+Writing at 0x000b2a3f... (86 %)
+Writing at 0x000b8b1a... (90 %)
+Writing at 0x000bea86... (93 %)
+Writing at 0x000c553e... (96 %)
+Writing at 0x000ca64b... (100 %)
+Wrote 773664 bytes (481550 compressed) at 0x00010000 in 5.0 seconds (effective 1234.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

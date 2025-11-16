@@ -1,0 +1,4 @@
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyUSB0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is 7d410ec2768aa7e7a9e616a8a7a70a8e3d2330e386e20194f035799cac983dfb[0m
+[0m
